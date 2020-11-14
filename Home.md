@@ -1,5 +1,7 @@
 Welcome to the datacommunicationfinalproject wiki!
 
+This was an a report on long distance communication. starting from the beginning. 
+
 The advancement of communication has come a long way. From passing information on the silk road in 130 B.C to sending information across the world in seconds. Human beings have been passing information along to one another since the beginning.  
 Then in the 1800s is when the focus on long distance communication would start to boom. Some of the earliest types of modern communication is the telephone, which was created by Alexander Graham Bell in the 19th century. Before the telephone, real time communication was only used by radio broadcasting. Alexander Graham Bell created the telephone in 1876 but was only used by rich people. The network of telephones was then developed to span towns, cities, countries and then continents. This was the beginning of the network structure. 
 Around the same time the next milestone in long range communication in the late 19th century was Radio and then Television. 
